@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+section {
+  scroll-margin-top: 120px;
+}
+
+#about,
+#services,
+#office {
+  scroll-margin-top: 120px;
+}
+:root {
+  --background: #f9f7f4;
+  --foreground: #273f30;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f9f7f4;
+    color: #2d2e2d;
+    font-family: var(--font-sans, sans-serif);
+    transition: overflow 0.3s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif, serif);
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif, serif);
+  }
+
+  .font-sans {
+    font-family: var(--font-sans, sans-serif);
+  }
+
+  .smooth-scroll {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Selection colors */
+::selection {
+  background-color: #c5d9ca;
+  color: #273f30;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f9f7f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #9abfa5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #6fa580;
+}
+
